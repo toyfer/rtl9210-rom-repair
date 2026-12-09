@@ -12,6 +12,11 @@ write dialect (E3/0x10 + E3/0x11) after one exact-length (0x60-byte) unlock
 read. Both units were recovered to firmware 1.35.6 with the golden recovery
 image untouched. No vendor firmware or vendor tool binaries are included.
 
+**追補（2026-12-09）:** 3 台目（Sabrent、FW 1.25.7 開始）を Linux の
+`sg_raw` から 1.35.6 へ更新した記録は
+[ADDENDUM-2026-12-09-SABRENT-LINUX.md](ADDENDUM-2026-12-09-SABRENT-LINUX.md)
+を参照。
+
 ---
 
 ## 対象ハードウェア
